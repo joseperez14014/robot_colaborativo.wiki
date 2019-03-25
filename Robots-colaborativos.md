@@ -1,0 +1,2 @@
+Welcome to the robot_colaborativo wiki!
+Para más información: <a href="https://www.atlas-robots.com/robots-especiales/robots-colaborativos>Robot colaborativo</a>[https://www.atlas-robots.com/robots-especiales/robots-colaborativos](Robot colaborativo)
